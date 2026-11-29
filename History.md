@@ -1,4 +1,11 @@
 
+1.4.7 / 2026-11-29
+==================
+
+ * fix setting status code in HTTP response
+ * add error logging middleware to `app`
+ * improve debug log in `getFontsPbf`
+
 1.4.6 / 2026-08-10
 ==================
 
