@@ -12,6 +12,10 @@ if (!FONT_PATH) {
 export const app = connect();
 
 app.use('/fonts', router(FONT_PATH));
+app.use((err, req, _res, next) => {
+  console.error('Error at %s %s: %j', req.method, req.url, err);
+  next(err);
+});
 
 if (import.meta.main) {
   app.listen(PORT);
