@@ -36,7 +36,7 @@
     "@pirxpilot/router": "~2",
     "debug": "~4",
     "etag": "~2",
-    "fresh": "~2"
+    "fresh": "~3"
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.7",

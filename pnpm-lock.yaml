@@ -24,8 +24,8 @@ importers:
         specifier: ~2
         version: 2.0.0
       fresh:
-        specifier: ~2
-        version: 2.0.0
+        specifier: ~3
+        version: 3.0.0
     devDependencies:
       '@biomejs/biome':
         specifier: 2.5.7
@@ -124,9 +124,9 @@ packages:
     resolution: {integrity: sha512-VAAHisD+mLp44CUBFlxhXE2f/5wi3FA2N3fIrUVfln9I61JtBG3QtY/Zhd23ohEW4cfGlT/Fn6IpM/wmfP6IRA==}
     engines: {node: '>=22'}
 
-  fresh@2.0.0:
-    resolution: {integrity: sha512-Rx/WycZ60HOaqLKAi6cHRKKI7zxWbJ31MhntmtwMoaTeF7XFH9hhBp8vITaMidfljRQ6eYWCKkaTK+ykVJHP2A==}
-    engines: {node: '>= 0.8'}
+  fresh@3.0.0:
+    resolution: {integrity: sha512-fy/52mIkHdrocRiOmCKplEWYp3BMt0wW1vNtJPkdX/MNaAIlnD3wqG5z+/pLU5EsUdn2i0HXjjdb0mkGGElK0Q==}
+    engines: {node: '>=22'}
 
   generate-function@2.3.1:
     resolution: {integrity: sha512-eeB5GfMNeevm/GRYq20ShmsaGcmI81kIX2K9XQx5miC8KdHaC6Jm0qQ8ZNeGOi7wYB8OsdxKs+Y2oVuTFuVwKQ==}
@@ -232,7 +232,7 @@ snapshots:
 
   etag@2.0.0: {}
 
-  fresh@2.0.0: {}
+  fresh@3.0.0: {}
 
   generate-function@2.3.1:
     dependencies:
