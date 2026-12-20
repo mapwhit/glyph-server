@@ -1,6 +1,6 @@
 {
   "name": "@mapwhit/glyph-server",
-  "version": "1.4.7",
+  "version": "1.4.8",
   "description": "Server for glyph/font files compatible with mapbox-gl-js",
   "keywords": [
     "map-glyph-server",

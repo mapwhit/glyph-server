@@ -1,4 +1,12 @@
 
+1.4.8 / 2026-12-20
+==================
+
+ * soft dependency update
+ * upgrade `biome` to 2.6.11
+ * upgrade `fresh` to 3.0.0
+ * upgrade `etag` to 2.0.0
+
 1.4.7 / 2026-11-29
 ==================
 
