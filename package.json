@@ -35,11 +35,11 @@
     "@pirxpilot/connect": "~5",
     "@pirxpilot/router": "~2",
     "debug": "~4",
-    "etag": "~1",
-    "fresh": "~2"
+    "etag": "~2",
+    "fresh": "~3"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.7",
+    "@biomejs/biome": "2.6.11",
     "supertest-fetch": "~2"
   }
 }
