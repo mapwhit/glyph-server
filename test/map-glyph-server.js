@@ -28,7 +28,7 @@ test('return a specific font', () =>
     .expect('Content-Type', 'application/x-protobuf')
     .expect('Content-Length', '75651')
     .expect('Cache-Control', 'public, max-age=2592000')
-    .expect('Etag', '"12783-O+uYHa1nljeTWqe1xiWgzTqMMDk"')
+    .expect('Etag', '"29s3~8JCkzUK68uHoqKNk5jlkCbtvL9TTQYL6d5WRinxk9So"')
     .expect(200));
 
 test('return a specific font again if no etag', () =>
@@ -36,7 +36,7 @@ test('return a specific font again if no etag', () =>
     .expect('Content-Type', 'application/x-protobuf')
     .expect('Content-Length', '75651')
     .expect('Cache-Control', 'public, max-age=2592000')
-    .expect('Etag', '"12783-O+uYHa1nljeTWqe1xiWgzTqMMDk"')
+    .expect('Etag', '"29s3~8JCkzUK68uHoqKNk5jlkCbtvL9TTQYL6d5WRinxk9So"')
     .expect(200));
 
 test('return a specific font again if etag does not match', () =>
@@ -49,18 +49,18 @@ test('return a specific font again if etag does not match', () =>
     .expect('Content-Type', 'application/x-protobuf')
     .expect('Content-Length', '75651')
     .expect('Cache-Control', 'public, max-age=2592000')
-    .expect('Etag', '"12783-O+uYHa1nljeTWqe1xiWgzTqMMDk"')
+    .expect('Etag', '"29s3~8JCkzUK68uHoqKNk5jlkCbtvL9TTQYL6d5WRinxk9So"')
     .expect(200));
 
 test('return not modified if etag matches', () =>
   fetch('/fonts/Metropolis%20Black/0-255.pbf', {
     headers: {
-      'If-None-Match': '"12783-O+uYHa1nljeTWqe1xiWgzTqMMDk"',
+      'If-None-Match': '"29s3~8JCkzUK68uHoqKNk5jlkCbtvL9TTQYL6d5WRinxk9So"',
       'Cache-Control': ''
     }
   })
     .expect('Cache-Control', 'public, max-age=2592000')
-    .expect('Etag', '"12783-O+uYHa1nljeTWqe1xiWgzTqMMDk"')
+    .expect('Etag', '"29s3~8JCkzUK68uHoqKNk5jlkCbtvL9TTQYL6d5WRinxk9So"')
     .expect(304));
 
 test('return a fallback font for invalid name', () =>

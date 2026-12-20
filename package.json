@@ -35,7 +35,7 @@
     "@pirxpilot/connect": "~5",
     "@pirxpilot/router": "~2",
     "debug": "~4",
-    "etag": "~1",
+    "etag": "~2",
     "fresh": "~2"
   },
   "devDependencies": {

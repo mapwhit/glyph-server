@@ -21,8 +21,8 @@ importers:
         specifier: ~4
         version: 4.4.3
       etag:
-        specifier: ~1
-        version: 1.8.1
+        specifier: ~2
+        version: 2.0.0
       fresh:
         specifier: ~2
         version: 2.0.0
@@ -120,9 +120,9 @@ packages:
       supports-color:
         optional: true
 
-  etag@1.8.1:
-    resolution: {integrity: sha512-aIL5Fx7mawVa300al2BnEE4iNvo1qETxLrPI/o05L7z6go7fCw1J6EQmbK4FmJ2AS7kgVF/KEZWufBfdClMcPg==}
-    engines: {node: '>= 0.6'}
+  etag@2.0.0:
+    resolution: {integrity: sha512-VAAHisD+mLp44CUBFlxhXE2f/5wi3FA2N3fIrUVfln9I61JtBG3QtY/Zhd23ohEW4cfGlT/Fn6IpM/wmfP6IRA==}
+    engines: {node: '>=22'}
 
   fresh@2.0.0:
     resolution: {integrity: sha512-Rx/WycZ60HOaqLKAi6cHRKKI7zxWbJ31MhntmtwMoaTeF7XFH9hhBp8vITaMidfljRQ6eYWCKkaTK+ykVJHP2A==}
@@ -230,7 +230,7 @@ snapshots:
     dependencies:
       ms: 2.1.3
 
-  etag@1.8.1: {}
+  etag@2.0.0: {}
 
   fresh@2.0.0: {}
 
